@@ -1,0 +1,1 @@
+Our Friday deploy passed staging, broke prod, and paged a guy who left the company in 2021. He still knew the fix.
